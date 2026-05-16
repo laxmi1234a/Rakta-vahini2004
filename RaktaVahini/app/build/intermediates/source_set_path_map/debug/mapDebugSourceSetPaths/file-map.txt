@@ -1,0 +1,68 @@
+com.raktavahini.app-customview-poolingcontainer-1.0.0-0 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\02fa8f42c1743b5032aa9aee155235f1\transformed\customview-poolingcontainer-1.0.0\res
+com.raktavahini.app-lifecycle-process-2.7.0-1 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\04ef7f0611ed35268d59703301042d79\transformed\lifecycle-process-2.7.0\res
+com.raktavahini.app-navigation-runtime-ktx-2.7.7-2 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\08ea7aff75bf4062d591ebaf570ba343\transformed\navigation-runtime-ktx-2.7.7\res
+com.raktavahini.app-core-ktx-1.12.0-3 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\141083aa6751c55d68fcbc0c6ec6315a\transformed\core-ktx-1.12.0\res
+com.raktavahini.app-savedstate-1.2.1-4 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\1c1e3c2e9314a5082b88f1d61a6e6ea3\transformed\savedstate-1.2.1\res
+com.raktavahini.app-foundation-release-5 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\1daf4a48a10f3af62cb1550e7b95f6e4\transformed\foundation-release\res
+com.raktavahini.app-profileinstaller-1.3.1-6 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\1e1db2fbd07fc68904f68c21ec3679ed\transformed\profileinstaller-1.3.1\res
+com.raktavahini.app-activity-ktx-1.8.2-7 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\1f35a022b31d54c428570db87c7543a3\transformed\activity-ktx-1.8.2\res
+com.raktavahini.app-lifecycle-livedata-core-2.7.0-8 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\1f3f2a9a829e38d513487541811707cd\transformed\lifecycle-livedata-core-2.7.0\res
+com.raktavahini.app-work-runtime-2.9.0-9 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\23d005e9011b0b41e9174e93bf6a940a\transformed\work-runtime-2.9.0\res
+com.raktavahini.app-ui-unit-release-10 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\243d70ada1ed5f2f051ac8e32a90a7a9\transformed\ui-unit-release\res
+com.raktavahini.app-foundation-layout-release-11 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\28ffbd95206f609112184ead22e8b011\transformed\foundation-layout-release\res
+com.raktavahini.app-navigation-compose-2.7.7-12 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\293660c11575439a8542342d4aa41e14\transformed\navigation-compose-2.7.7\res
+com.raktavahini.app-ui-graphics-release-13 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\2bac9c77af90e5e05f1d6adeeb57676d\transformed\ui-graphics-release\res
+com.raktavahini.app-animation-core-release-14 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\2d1a2c5d118f24528ec6d6e3be02c9f8\transformed\animation-core-release\res
+com.raktavahini.app-lifecycle-viewmodel-savedstate-2.7.0-15 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\2eaeab8bbe1d017273b5888c98743ad8\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.raktavahini.app-room-runtime-2.6.1-16 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\32f86f8d845ec0a274cf4ac1f74b5561\transformed\room-runtime-2.6.1\res
+com.raktavahini.app-lifecycle-viewmodel-compose-2.7.0-17 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\3cf4e62e17d4f8159f3ec92f729d2979\transformed\lifecycle-viewmodel-compose-2.7.0\res
+com.raktavahini.app-runtime-livedata-1.6.3-18 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\400053b925b2c12be10ee375a2693162\transformed\runtime-livedata-1.6.3\res
+com.raktavahini.app-runtime-saveable-release-19 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\4076373969133df4e72bb0eb5ab780a9\transformed\runtime-saveable-release\res
+com.raktavahini.app-appcompat-resources-1.6.1-20 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\43b8215511813424a7d804c6286d67d6\transformed\appcompat-resources-1.6.1\res
+com.raktavahini.app-savedstate-ktx-1.2.1-21 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\460ef1b2e747e757a6645403498a9c42\transformed\savedstate-ktx-1.2.1\res
+com.raktavahini.app-annotation-experimental-1.4.0-22 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\4e293022e5786015aabd537d8d6cc2a6\transformed\annotation-experimental-1.4.0\res
+com.raktavahini.app-lifecycle-runtime-2.7.0-23 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\593ce96a1f07e1763cb5f776690233d5\transformed\lifecycle-runtime-2.7.0\res
+com.raktavahini.app-work-runtime-ktx-2.9.0-24 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\5c44bcadc40f5c7be8b264a09d59112e\transformed\work-runtime-ktx-2.9.0\res
+com.raktavahini.app-ui-util-release-25 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\5f243c7e970980e13ee2936d6cc43c1e\transformed\ui-util-release\res
+com.raktavahini.app-navigation-common-ktx-2.7.7-26 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\6134cd0f4e59c9aa2b320684e49de425\transformed\navigation-common-ktx-2.7.7\res
+com.raktavahini.app-material3-release-27 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\6402847eee4ca0e8272ade7b949bc011\transformed\material3-release\res
+com.raktavahini.app-animation-release-28 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\64b2746240fb7e56eaa195cf646f2a92\transformed\animation-release\res
+com.raktavahini.app-navigation-common-2.7.7-29 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\653cf37dc4da3e272bbe53cddbf94068\transformed\navigation-common-2.7.7\res
+com.raktavahini.app-ui-tooling-preview-release-30 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\666d952e5648a89fd61c0df6bcbacbc6\transformed\ui-tooling-preview-release\res
+com.raktavahini.app-lifecycle-livedata-2.7.0-31 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\672153df759475207bbad26dc159fa5d\transformed\lifecycle-livedata-2.7.0\res
+com.raktavahini.app-room-ktx-2.6.1-32 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\6952d594cc0f3d873f02306c41c91669\transformed\room-ktx-2.6.1\res
+com.raktavahini.app-ui-tooling-data-release-33 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\69bcf8af771f6bd7d840a37d9cff7b6a\transformed\ui-tooling-data-release\res
+com.raktavahini.app-datastore-1.0.0-34 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\6a3c5c3a08bca530c25f92987dba7506\transformed\datastore-1.0.0\res
+com.raktavahini.app-ui-text-release-35 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\711feef498bb0168525326a205a98c25\transformed\ui-text-release\res
+com.raktavahini.app-ui-geometry-release-36 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\77afc3b5eae02eb75b07a2180c9f5479\transformed\ui-geometry-release\res
+com.raktavahini.app-lifecycle-viewmodel-2.7.0-37 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\7e7c0cc6e07ac79da2f5c59ff34684a3\transformed\lifecycle-viewmodel-2.7.0\res
+com.raktavahini.app-coil-base-2.6.0-38 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\7ed79b9f31cee6a6f7f219956dff30e5\transformed\coil-base-2.6.0\res
+com.raktavahini.app-startup-runtime-1.1.1-39 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\7ede9294b8cf5cb2b9a0de16c25aa9a4\transformed\startup-runtime-1.1.1\res
+com.raktavahini.app-datastore-preferences-1.0.0-40 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\8342c54e2c98b3ed7f47fd603583681c\transformed\datastore-preferences-1.0.0\res
+com.raktavahini.app-lifecycle-livedata-core-ktx-2.7.0-41 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\8572af3ec1b86c13bfec6c2ffd7e7994\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.raktavahini.app-activity-compose-1.8.2-42 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\8943001eabf77c61025eb441fd1a5db5\transformed\activity-compose-1.8.2\res
+com.raktavahini.app-ui-release-43 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\8c4041353c6cdb9c4bf5eacbf5edee4e\transformed\ui-release\res
+com.raktavahini.app-material-release-44 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\90e34e97444548f291e87b707ae264af\transformed\material-release\res
+com.raktavahini.app-lifecycle-service-2.7.0-45 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\93b1e209c60728694d09d52e980010d8\transformed\lifecycle-service-2.7.0\res
+com.raktavahini.app-lifecycle-runtime-ktx-2.7.0-46 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\98945e365ea422bcc0d04fac3ea5e9b3\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.raktavahini.app-navigation-runtime-2.7.7-47 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\b4d0eeac07dc4b6f6fd0b3a1ed441474\transformed\navigation-runtime-2.7.7\res
+com.raktavahini.app-lifecycle-livedata-ktx-2.7.0-48 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\b989a25f1b5c8420317cb7dcb832ac65\transformed\lifecycle-livedata-ktx-2.7.0\res
+com.raktavahini.app-core-1.12.0-49 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\b9b2a17796fd4afff756ea593f950e97\transformed\core-1.12.0\res
+com.raktavahini.app-core-runtime-2.2.0-50 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\bcd45208cfdff00d22d83aa80954e656\transformed\core-runtime-2.2.0\res
+com.raktavahini.app-lifecycle-viewmodel-ktx-2.7.0-51 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\c43abfc1b94f0d37ee8cab4e912fc20d\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.raktavahini.app-sqlite-framework-2.4.0-52 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\c456f88491778fd679a1da22650cba3f\transformed\sqlite-framework-2.4.0\res
+com.raktavahini.app-material-icons-extended-release-53 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\c5cbceb40eb9fb74897d22f28bcee9d1\transformed\material-icons-extended-release\res
+com.raktavahini.app-ui-tooling-release-54 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\cf1ef60ab4fcf85d4ae08e31105c707b\transformed\ui-tooling-release\res
+com.raktavahini.app-runtime-release-55 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\cfc472a7cbd0049dc88af355afba700c\transformed\runtime-release\res
+com.raktavahini.app-material-icons-core-release-56 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\d298722033924f710e0bc74ab9f76408\transformed\material-icons-core-release\res
+com.raktavahini.app-material-ripple-release-57 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\e125e72f054f7498ce1a97b1b8d656e0\transformed\material-ripple-release\res
+com.raktavahini.app-activity-1.8.2-58 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\e205b62307cc39d200e9beb1ae7087f1\transformed\activity-1.8.2\res
+com.raktavahini.app-sqlite-2.4.0-59 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\e2b6f0a5ee42119077248802de9629f4\transformed\sqlite-2.4.0\res
+com.raktavahini.app-emoji2-1.3.0-60 C:\Users\LAXMI M H\.gradle\caches\9.0.0\transforms\e6126d6619c9385fa12ac369e75c414f\transformed\emoji2-1.3.0\res
+com.raktavahini.app-pngs-61 C:\Users\LAXMI M H\Downloads\5_6062217493580095360 (1)\RaktaVahini\app\build\generated\res\pngs\debug
+com.raktavahini.app-resValues-62 C:\Users\LAXMI M H\Downloads\5_6062217493580095360 (1)\RaktaVahini\app\build\generated\res\resValues\debug
+com.raktavahini.app-packageDebugResources-63 C:\Users\LAXMI M H\Downloads\5_6062217493580095360 (1)\RaktaVahini\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.raktavahini.app-packageDebugResources-64 C:\Users\LAXMI M H\Downloads\5_6062217493580095360 (1)\RaktaVahini\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.raktavahini.app-debug-65 C:\Users\LAXMI M H\Downloads\5_6062217493580095360 (1)\RaktaVahini\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.raktavahini.app-debug-66 C:\Users\LAXMI M H\Downloads\5_6062217493580095360 (1)\RaktaVahini\app\src\debug\res
+com.raktavahini.app-main-67 C:\Users\LAXMI M H\Downloads\5_6062217493580095360 (1)\RaktaVahini\app\src\main\res

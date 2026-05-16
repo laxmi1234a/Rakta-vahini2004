@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string app_name_kn
+string days_rule
+string eligible
+string emergency_search
+string log_donation
+string not_eligible
+string register_donor
+string tagline
+string thank_you_body
+string thank_you_title
+style Theme.RaktaVahini
+xml backup_rules
+xml data_extraction_rules
